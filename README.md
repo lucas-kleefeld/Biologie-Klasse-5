@@ -5,11 +5,11 @@ Lernumgebung für den Biologieunterricht in Klasse 5 (Realschule NRW, Kernlehrpl
 ## Die sechs Reihen
 
 1. **Biologie: die Lehre vom Leben**: Kennzeichen des Lebendigen, Forscherweg und Versuchsprotokoll, Lupe und biologische Zeichnung, Wirbeltiere und Wirbellose, Bestimmungsschlüssel *(fertig)*
-2. **Haustiere und Nutztiere** *(in Vorbereitung)*
-3. **Wirbeltiere in ihren Lebensräumen** *(in Vorbereitung)*
-4. **Blütenpflanzen** *(in Vorbereitung)*
-5. **Nutzpflanzen** *(in Vorbereitung)*
-6. **Lebensraum vor der Haustür und Naturschutz** *(in Vorbereitung)*
+2. **Haustiere und Nutztiere**: Vom Wolf zum Hund, Körpersprache, Katze, Rind und Wiederkäuer, Huhn und Eiercode, artgerechte Tierhaltung *(fertig)*
+3. **Wirbeltiere in ihren Lebensräumen**: Fische, Amphibien, Reptilien, Vögel und Fliegen, Säugetiere und ihre Angepasstheiten *(fertig)*
+4. **Blütenpflanzen**: Aufbau der Pflanze, Blüte, Bestäubung und Befruchtung, Verbreitung von Früchten und Samen, Keimung *(fertig)*
+5. **Nutzpflanzen**: Getreide, Kartoffel, Obst und Gemüse, Züchtung *(fertig)*
+6. **Lebensraum vor der Haustür und Naturschutz**: Wiese, Hecke, Nahrungsketten und -netze, Naturschutz *(fertig)*
 
 ## Reihen freischalten
 
@@ -18,6 +18,7 @@ In `freigabe.json` steht für jede Reihe `true` (sichtbar) oder `false` (gesperr
 ## Aufbau
 
 - `werkzeug/bauen.py` erzeugt alle Seiten (`cd werkzeug && python3 bauen.py`).
-- `werkzeug/reihe1_texte.py`: Lerntexte, `werkzeug/reihe1_rest.py`: Aufgaben, Übungen und Modellseiten, `werkzeug/zeichnungen*.py`: Zeichnungen.
+- `werkzeug/reiheN_texte.py`: Lerntexte, `werkzeug/reiheN_rest.py`: Aufgaben, Übungen und Modellseiten, `werkzeug/zeichnungen*.py`: Zeichnungen (N = 1 bis 6).
+- `ALLE_FREI=1 python3 bauen.py` baut zum Ansehen alle Reihen, unabhängig von `freigabe.json`. Vor dem Hochladen normal bauen.
 - `assets/uebungen.js`: Übungstypen (Quiz, Zuordnen, Sortieren, Lückentext, Reihenfolge, Schreibtraining). Prüfen und Lösung sind erst möglich, wenn alles bearbeitet ist.
-- `assets/reihe1.js`: Modelle der Reihe 1 (Lebt das?, Bodentiere bestimmen, Lupensuche).
+- `assets/reihe1.js` bis `assets/reihe6.js`: Modelle der Reihen, zum Beispiel Lupensuche, Körpersprache des Hundes, Schwimmblase, Blüte erkunden, Keimungsversuch, Mais züchten, Nahrungsnetz und Mähen.

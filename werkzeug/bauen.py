@@ -12,17 +12,26 @@ AFB_TEXT = {"I": "AFB I", "II": "AFB II", "III": "AFB III"}
 with open(os.path.join(REPO, "freigabe.json"), encoding="utf-8") as _f:
     _FREI = json.load(_f)
 FREI = {int(k.split()[-1]) for k, v in _FREI.items() if k.startswith("Reihe") and v is True}
+if os.environ.get("ALLE_FREI"):   # nur zum lokalen Testen: alle Reihen bauen
+    FREI = set(REIHEN)
 
 # ======================================================================
-# Daten der Reihen (bisher ausgearbeitet: Reihe 1)
+# Daten der Reihen: je Reihe zeichnungenN.py, reiheN_texte.py, reiheN_rest.py
 # ======================================================================
-import zeichnungen1 as Z1
-from reihe1_texte import LERNTEXTE as LT1
-from reihe1_rest import AUFGABEN as AUF1, UEBUNGEN as UEB1, MODELLE as MOD1, TRAINING as TRAIN1
+import importlib
 
+DATEN = {}
 FIGUREN = {}
-FIGUREN.update(Z1.FIGUREN)
-FERTIG = {1}
+for _n in REIHEN:
+    try:
+        _z = importlib.import_module(f"zeichnungen{_n}")
+        _t = importlib.import_module(f"reihe{_n}_texte")
+        _r = importlib.import_module(f"reihe{_n}_rest")
+    except ModuleNotFoundError:
+        continue
+    FIGUREN.update(_z.FIGUREN)
+    DATEN[_n] = (_t, _r)
+FERTIG = set(DATEN)
 
 
 def figuren_einsetzen(text):
@@ -217,13 +226,16 @@ seite("index.html", "Übersicht", f"""
 # ======================================================================
 # Reihen bauen
 # ======================================================================
-baue_reihe(1, LT1, AUF1, UEB1, MOD1,
-           "Was Leben ausmacht und wie Biologinnen und Biologen arbeiten: beobachten, forschen, zeichnen, ordnen und bestimmen.",
-           training=TRAIN1,
-           training_text="Wiederhole die wichtigsten Inhalte der Reihe: Fachbegriffe, Bodentiere und das Erklären in ganzen Sätzen.")
-
-for _nr in (2, 3, 4, 5, 6):
-    if _nr in FREI:
+KOPFTEXTE = {
+    1: ("Was Leben ausmacht und wie Biologinnen und Biologen arbeiten: beobachten, forschen, zeichnen, ordnen und bestimmen.",
+        "Wiederhole die wichtigsten Inhalte der Reihe: Fachbegriffe, Bodentiere und das Erklären in ganzen Sätzen."),
+}
+for _nr in REIHEN:
+    if _nr in DATEN:
+        _t, _r = DATEN[_nr]
+        kopf, ttext = KOPFTEXTE.get(_nr) or (_r.KOPFTEXT, _r.TRAINING_TEXT)
+        baue_reihe(_nr, _t.LERNTEXTE, _r.AUFGABEN, _r.UEBUNGEN, _r.MODELLE, kopf, training=_r.TRAINING, training_text=ttext)
+    elif _nr in FREI:
         gesperrt(_nr, "Diese Reihe wird gerade vorbereitet. Bald findest du hier Lerntexte, Übungen und Modelle.")
     else:
         gesperrt(_nr, "Diese Reihe ist noch nicht freigeschaltet. Deine Lehrkraft schaltet sie frei, sobald ihr im Unterricht damit anfangt.")

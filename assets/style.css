@@ -41,6 +41,8 @@
   --ill-gelb-weich: #fff3cd;
   --ill-sand: #f2e3cc;
   --ill-braun: #c99a6b;
+  --ill-orange: #f2a65a;
+  --ill-violett: #c9b5f2;
 
   --marker: #ffe58a;
   --notiz: #fff5c9;
@@ -71,7 +73,7 @@
     --methylenblau: #86a9ee; --eosin: #ee8bb0; --malachit: #63caa7; --bernstein: #e6aa5c; --koralle: #f0987f; --violett: #b9a0f0;
     --ill-blau: #2c4466; --ill-blau-tief: #3c5d8f; --ill-blau-weich: #1f2c3c;
     --ill-rosa: #5a2c3e; --ill-rosa-tief: #9c4a69; --ill-rosa-weich: #2f2028;
-    --ill-gruen: #24493c; --ill-gruen-weich: #1b2c26; --ill-gelb: #5e4c1c; --ill-gelb-weich: #2e2919; --ill-sand: #4a3f30; --ill-braun: #7a5634;
+    --ill-gruen: #24493c; --ill-gruen-weich: #1b2c26; --ill-gelb: #5e4c1c; --ill-gelb-weich: #2e2919; --ill-sand: #4a3f30; --ill-braun: #7a5634; --ill-orange: #9a5a22; --ill-violett: #4b3b70;
     --marker: rgba(255, 214, 90, 0.32); --notiz: #2f2b1b; --notiz-blau: #1f2b3a;
     --richtig: #6fd197; --richtig-hell: #1b3326; --falsch: #f08b8b; --falsch-hell: #3a1f20;
     color-scheme: dark;
@@ -133,7 +135,7 @@ li + li { margin-top: 0.3em; }
 .ill .f-rosa { fill: var(--ill-rosa); } .ill .f-rosa-tief { fill: var(--ill-rosa-tief); } .ill .f-rosa-weich { fill: var(--ill-rosa-weich); }
 .ill .f-gruen { fill: var(--ill-gruen); } .ill .f-gruen-weich { fill: var(--ill-gruen-weich); }
 .ill .f-gelb { fill: var(--ill-gelb); } .ill .f-gelb-weich { fill: var(--ill-gelb-weich); }
-.ill .f-sand { fill: var(--ill-sand); } .ill .f-braun { fill: var(--ill-braun); } .ill .f-weiss { fill: var(--flaeche); } .ill .f-papier { fill: var(--papier); }
+.ill .f-sand { fill: var(--ill-sand); } .ill .f-braun { fill: var(--ill-braun); } .ill .f-orange { fill: var(--ill-orange); } .ill .f-violett { fill: var(--ill-violett); } .ill .f-weiss { fill: var(--flaeche); } .ill .f-papier { fill: var(--papier); }
 .ill .k-blau { stroke: var(--methylenblau); } .ill .k-rosa { stroke: var(--eosin); }
 .ill .k-gruen { stroke: var(--malachit); } .ill .k-bernstein { stroke: var(--bernstein); }
 .ill .k-koralle { stroke: var(--koralle); } .ill .k-violett { stroke: var(--violett); }
@@ -597,3 +599,93 @@ p.rueckmeldung.schlecht { color: var(--falsch); font-weight: 600; }
 .lp-liste li.gefunden { border-style: solid; border-color: var(--richtig); color: var(--richtig); font-weight: 600; }
 
 [hidden] { display: none !important; }
+
+/* ---------- Reihe 2 (Klasse 5): Modelle ---------- */
+#ks-bild { max-height: 300px; width: 100%; }
+.ks-steuerung { display: grid; gap: 0.6rem 1.2rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin: 0.6rem 0 1rem; }
+.ks-titel { margin: 0 0 0.25rem; font-weight: 700; }
+.ks-gruppe .wahl { flex-wrap: wrap; }
+.gb-bild { position: relative; }
+.gb-ueber { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gb-zone { fill: transparent; stroke: var(--farbe); stroke-width: 2; stroke-dasharray: 5 4; cursor: pointer; }
+.gb-zone:hover, .gb-zone:focus-visible { fill: color-mix(in srgb, var(--farbe) 18%, transparent); outline: none; }
+.gb-zone.gesehen { stroke-dasharray: none; }
+.gb-zone.aktiv { fill: color-mix(in srgb, var(--farbe) 28%, transparent); stroke-width: 3; }
+#ec .wahl { flex-wrap: wrap; margin: 0.6rem 0 1rem; }
+#ec-feld { width: 12em; letter-spacing: 0.04em; }
+
+/* ---------- Reihe 3 (Klasse 5): Modelle ---------- */
+.tm-flaeche { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.tm-tier { margin: 0; padding: 0.6rem 0.8rem; border: 2px solid var(--linie); border-radius: 14px; background: var(--flaeche); }
+.tm-tier svg { width: 100%; max-height: 120px; }
+.tm-tier figcaption { text-align: center; margin-bottom: 0.4rem; }
+.tm-balken { display: grid; grid-template-columns: auto 1fr 5.8rem; align-items: center; gap: 0.5rem; font-size: 0.9rem; margin: 0.25rem 0; }
+.tm-leiste { height: 0.8rem; border-radius: 999px; background: var(--linie); overflow: hidden; }
+.tm-leiste > div { height: 100%; width: 0; background: var(--koralle); transition: width 0.3s; }
+.tm-leiste > div.gruen { background: var(--richtig); }
+.tm-leiste > div.gelb { background: var(--bernstein); }
+@media (prefers-reduced-motion: reduce) { .tm-leiste > div { transition: none; } }
+
+/* ---------- Reihe 4 (Klasse 5): Blüte erkunden, Keimungsversuch ---------- */
+.sk-flaeche { display: grid; gap: 1rem; align-items: start; }
+@media (min-width: 46rem) { .sk-flaeche { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+.bl-bild { width: 100%; max-height: 420px; }
+.sk-teil { cursor: pointer; }
+.sk-teil:hover .kf { fill: var(--ill-gelb); }
+.sk-teil:hover .kf-s { stroke: var(--ill-gelb) !important; }
+.sk-teil:focus { outline: none; }
+.sk-teil:focus-visible .kf { fill: var(--ill-blau); }
+.sk-teil.aktiv .kf { fill: var(--ill-rosa-tief); }
+.sk-teil.aktiv .kf-s { stroke: var(--koralle) !important; }
+.sk-teil.richtig .kf { fill: var(--richtig-hell); }
+.sk-teil.richtig .kf-s { stroke: var(--richtig) !important; }
+.sk-teil.falsch .kf { fill: var(--falsch-hell); }
+.sk-teil.falsch .kf-s { stroke: var(--falsch) !important; }
+.sk-liste { margin: 1rem 0 2rem; }
+.sk-liste li { margin-bottom: 0.4rem; }
+.kv-bedingungen { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; margin-bottom: 0.4rem; }
+#kv-bild { width: 100%; max-height: 340px; border-radius: 12px; }
+#kv-protokoll table { font-size: 0.92rem; }
+
+/* ---------- Reihe 5 (Klasse 5): Züchtung, Stärkenachweis ---------- */
+.zu-feld { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.2rem, 1fr)); gap: 0.5rem; margin: 0.6rem 0; }
+.zu-pflanze { display: flex; flex-direction: column; align-items: center; padding: 0.3rem; border: 2px solid var(--linie); border-radius: 12px; background: var(--flaeche); color: var(--tinte); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.zu-pflanze svg { width: 100%; height: 9rem; }
+.zu-pflanze:hover { border-color: var(--farbe); }
+.zu-pflanze[aria-pressed="true"] { border-color: var(--tinte); background: var(--farbe-hell); box-shadow: 3px 3px 0 var(--farbe); }
+#zu-diagramm { width: 100%; margin-top: 0.6rem; }
+.st-proben { margin-bottom: 0.8rem; }
+.st-flaeche { display: grid; gap: 1rem; align-items: center; }
+@media (min-width: 40rem) { .st-flaeche { grid-template-columns: 1fr 1fr; } }
+#st-bild { width: 100%; max-height: 240px; }
+#st-vermutung { margin: 0.4rem 0 0.8rem; }
+
+/* ---------- Reihe 6 (Klasse 5): Nahrungsnetz, Mähen ---------- */
+#nn-bild { width: 100%; height: auto; display: block; }
+.nn-art { cursor: pointer; }
+.nn-art:hover rect, .nn-art:focus-visible rect { stroke-width: 4; }
+.nn-art:focus { outline: none; }
+.nn-art.weg { opacity: 0.35; }
+.nn-art.weg rect { stroke-dasharray: 6 5; }
+.nn-art.hunger .kf { fill: var(--falsch-hell); }
+.nn-art.hunger rect { stroke: var(--falsch); stroke-dasharray: 3 4; }
+.nn-art.knapp .kf { fill: var(--ill-orange); }
+.nn-art.mehr .kf { fill: var(--richtig-hell); }
+.nn-art.mehr rect { stroke: var(--richtig); }
+.nn-pfeil { transition: opacity 0.2s; }
+.nn-pfeil.aus { opacity: 0.12; }
+.nn-legende { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; font-size: 0.88rem; margin: 0.6rem 0; }
+.nn-legende span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.nn-l { display: inline-block; width: 1.2rem; height: 0.85rem; border-radius: 4px; border: 2px solid var(--tinte); }
+.nn-l.weg { opacity: 0.35; border-style: dashed; }
+.nn-l.hunger { background: var(--falsch-hell); border-color: var(--falsch); border-style: dotted; }
+.nn-l.knapp { background: var(--ill-orange); }
+.nn-l.mehr { background: var(--richtig-hell); border-color: var(--richtig); }
+#nn-text p { margin: 0.25rem 0; }
+#mw-bild { width: 100%; height: auto; display: block; border-radius: 12px; background: var(--ill-blau-weich, transparent); }
+.mw-werte { display: grid; gap: 0.5rem; margin: 0.8rem 0; }
+.mw-werte > div { display: grid; grid-template-columns: 1fr; gap: 0.2rem 0.8rem; align-items: center; }
+@media (min-width: 40rem) { .mw-werte > div { grid-template-columns: 15rem 1fr 4.5rem; } }
+.mw-balken { height: 1rem; border: 2px solid var(--tinte); border-radius: 999px; overflow: hidden; background: var(--flaeche); }
+.mw-balken i { display: block; height: 100%; background: var(--farbe); transition: width 0.25s; }
+.mw-werte strong { font-variant-numeric: tabular-nums; white-space: nowrap; }

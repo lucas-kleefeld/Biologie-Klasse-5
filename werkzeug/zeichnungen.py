@@ -246,6 +246,14 @@ def aehre(x, y, s=1.0):
     return _g(x, y, s, i)
 
 
+def maus(x, y, s=1.0):
+    i = '<path class="s2" fill="none" d="M-40 10 C -70 14, -80 -6, -96 0"/>'
+    i += '<path class="s f-blau-weich" d="M-44 10 C -46 -20, 10 -30, 30 -10 L 46 0 C 50 6, 44 12, 36 12 Z"/>'
+    i += '<circle class="s f-rosa" cx="16" cy="-20" r="11"/><circle class="d" cx="32" cy="-6" r="2"/><circle class="d" cx="48" cy="3" r="2.6"/>'
+    i += '<path class="s2" fill="none" d="M46 2 l 14 -6 M 46 4 l 14 4"/>'
+    return _g(x, y, s, i)
+
+
 def eidechse(x, y, s=1.0):
     i = '<path class="s f-gruen" d="M-70 6 C -50 10, -30 8, -20 4 L -16 -6 C -40 -4, -60 0, -70 6 Z"/>'
     i += '<path class="s f-gruen" d="M-22 -6 C -10 -16, 24 -16, 36 -8 C 46 -10, 58 -6, 62 0 C 58 6, 46 8, 36 6 C 24 12, -10 12, -22 4 Z"/>'

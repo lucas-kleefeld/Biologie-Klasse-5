@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modell: Wo steckt Stärke drin? – Biologie Klasse 5</title>
+  <meta name="description" content="Lebensmittel mit Iod-Lösung testen">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script src="../../assets/reihe5.js" defer></script>
+</head>
+<body class="reihe-5">
+  <header class="kopf">
+    <div class="huelle">
+      <a class="marke" href="../../index.html"><svg class="ill" viewBox="0 0 40 40" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="s f-gruen" d="M8 30 C 4 18, 12 6, 22 5 C 34 4, 38 16, 33 26 C 29 34, 14 36, 8 30 Z"/><path class="s2 k-gruen" fill="none" d="M10 31 C 16 24, 22 18, 30 10"/><circle class="s f-rosa-tief" cx="30" cy="30" r="6"/></svg>Biologie Klasse 5</a>
+      <nav aria-label="Brotkrümel"><ol class="pfad"><li><a href="../index.html">Nutzpflanzen</a></li><li aria-current="page">Modell</li></ol></nav>
+    </div>
+  </header>
+  <main id="inhalt">
+
+<article class="spalte lerntext">
+  <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path transform="translate(32 30) scale(1.3)" class="s f-braun" d="M0 -14 C 6 -5, 10 0, 10 5 A 10 10 0 0 1 -10 5 C -10 0, -6 -5, 0 -14 Z"/></svg><h1>Modell: Wo steckt Stärke drin?</h1></div>
+  
+<p class="lead">Teste verschiedene Lebensmittel mit Iod-Kaliumiodid-Lösung. Wähle eine Probe aus und tropfe die Lösung darauf. Vorher kannst du eine Vermutung abgeben.</p>
+<div class="modell" id="st">
+  <div class="wahl st-proben" role="group" aria-label="Probe wählen"><button type="button" data-probe="kartoffel" aria-pressed="false">Kartoffel</button><button type="button" data-probe="brot" aria-pressed="false">Brot</button><button type="button" data-probe="nudeln" aria-pressed="false">Nudeln (gekocht)</button><button type="button" data-probe="reis" aria-pressed="false">Reis (gekocht)</button><button type="button" data-probe="banane" aria-pressed="false">grüne Banane</button><button type="button" data-probe="apfel" aria-pressed="false">reifer Apfel</button><button type="button" data-probe="gurke" aria-pressed="false">Gurke</button><button type="button" data-probe="kaese" aria-pressed="false">Käse</button></div>
+  <div class="st-flaeche">
+    <svg id="st-bild" class="ill" viewBox="0 0 300 220" role="img" aria-label="Probe auf einem Teller mit Tropfpipette"></svg>
+    <div class="schritt-text">
+      <p id="st-frage">Wähle eine Probe.</p>
+      <div class="wahl" role="group" aria-label="Deine Vermutung" id="st-vermutung" hidden>
+        <button type="button" data-v="ja" aria-pressed="false">enthält Stärke</button>
+        <button type="button" data-v="nein" aria-pressed="false">keine Stärke</button>
+      </div>
+      <div class="knopfreihe"><button type="button" class="knopf" id="st-tropfen" disabled>Iod-Lösung auftropfen</button></div>
+      <p id="st-ergebnis" aria-live="polite"></p>
+    </div>
+  </div>
+  <div id="st-tabelle"></div>
+</div>
+<script type="application/json" id="st-daten">{"kartoffel": {"name": "Kartoffel", "staerke": true, "text": "Kartoffelknollen sind ein Stärkespeicher."}, "brot": {"name": "Brot", "staerke": true, "text": "Brot wird aus Mehl gebacken, und Mehl besteht vor allem aus Stärke."}, "nudeln": {"name": "Nudeln (gekocht)", "staerke": true, "text": "Nudeln werden aus Mehl hergestellt."}, "reis": {"name": "Reis (gekocht)", "staerke": true, "text": "Reiskörner sind wie alle Getreidekörner voller Stärke."}, "banane": {"name": "grüne Banane", "staerke": true, "text": "Unreife Bananen enthalten viel Stärke. Beim Reifen wird sie in Zucker umgewandelt."}, "apfel": {"name": "reifer Apfel", "staerke": false, "text": "Reife Äpfel enthalten Zucker, aber kaum Stärke."}, "gurke": {"name": "Gurke", "staerke": false, "text": "Die Gurke besteht fast nur aus Wasser."}, "kaese": {"name": "Käse", "staerke": false, "text": "Käse wird aus Milch gemacht und enthält Fett und Eiweiß, aber keine Stärke."}}</script>
+<h2>Arbeitsaufträge</h2>
+<ol>
+  <li>Teste alle acht Proben. Gib vorher jeweils eine Vermutung ab. Wie oft lagst du richtig?</li>
+  <li>Ordne die Proben: Welche stammen von Pflanzenteilen, die als Nährstoffspeicher dienen?</li>
+  <li>Erkläre, warum eine grüne Banane Stärke enthält, eine reife aber kaum noch.</li>
+</ol>
+<h3>Grenzen des Modells</h3>
+<p>Im echten Versuch ist die Färbung nicht immer eindeutig. Manche Lebensmittel enthalten nur wenig Stärke und färben sich nur leicht. Iod-Lösung ist ein Laborstoff: Im Unterricht arbeitet man damit nur mit Schutzbrille und unter Aufsicht.</p>
+
+  <nav class="weiter" aria-label="Navigation"><a href="../index.html">Zur Übersicht der Reihe</a></nav>
+</article>
+  </main>
+  <footer class="fuss">
+    <div class="huelle">
+      <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
+    </div>
+  </footer>
+</body>
+</html>

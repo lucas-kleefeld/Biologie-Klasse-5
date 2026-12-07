@@ -143,7 +143,7 @@ UEBUNGSTEST = {
 "titel": "Übungstest: Hunde und Katzen",
 "kurz": "Teste dich wie im echten Test, mit vier Teilen",
 "typ": "test",
-"anleitung": "Bearbeite die vier Teile wie in einem echten Test, am besten ohne nachzuschauen. Jeden Teil kannst du erst prüfen, wenn du ihn vollständig bearbeitet hast. Danach siehst du, was richtig ist, und kannst nachlesen, wo du noch üben musst.",
+"anleitung": "Bearbeite alle vier Teile wie in einem echten Test, am besten ohne nachzuschauen. Erst wenn du alles bearbeitet hast, kannst du den Test unten auswerten. Danach siehst du, was richtig ist, und kannst dir bei jedem Teil die Lösung ansehen.",
 "teile": [
  {"titel": "Beantworte die Fragen", "punkte": 8, "typ": "lueckentext", "daten": {"wortspeicher": False, "text":
   "<ol class='test-fragen'>"

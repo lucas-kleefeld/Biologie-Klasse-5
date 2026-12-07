@@ -7,6 +7,7 @@
   <meta name="description" content="Teste dich wie im echten Test, mit vier Teilen">
   <link rel="stylesheet" href="../../assets/style.css">
   <script src="../../assets/uebungen.js" defer></script>
+  <script src="../../assets/test.js" defer></script>
 </head>
 <body class="reihe-2">
   <header class="kopf">
@@ -17,9 +18,9 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext test-modus">
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path class="s f-gelb" d="M10 14 Q 10 8 16 8 H 48 Q 54 8 54 14 V 38 Q 54 44 48 44 H 28 L 18 54 L 20 44 H 16 Q 10 44 10 38 Z"/><text class="h" x="32" y="36" text-anchor="middle">?</text></svg><h1>Übungstest: Hunde und Katzen</h1></div>
-  <p class="lead">Bearbeite die vier Teile wie in einem echten Test, am besten ohne nachzuschauen. Jeden Teil kannst du erst prüfen, wenn du ihn vollständig bearbeitet hast. Danach siehst du, was richtig ist, und kannst nachlesen, wo du noch üben musst.</p>
+  <p class="lead">Bearbeite alle vier Teile wie in einem echten Test, am besten ohne nachzuschauen. Erst wenn du alles bearbeitet hast, kannst du den Test unten auswerten. Danach siehst du, was richtig ist, und kannst dir bei jedem Teil die Lösung ansehen.</p>
   <p class="legende">Insgesamt 28 Punkte. Zum Nachlesen: <a href="../lerntexte/01-vom-wolf-zum-hund.html">Vom Wolf zum Hund</a> · <a href="../lerntexte/02-der-hund.html">Der Hund</a> · <a href="../lerntexte/03-die-katze.html">Die Katze</a></p>
   <section class="test-teil"><h2>Teil 1: Beantworte die Fragen <span class="test-punkte">8 Punkte</span></h2><div class="uebung" data-typ="lueckentext">
 <script type="application/json">
@@ -118,6 +119,12 @@
 }
 </script>
 </div></section>
+  <section class="test-abgabe" aria-labelledby="test-ab-titel">
+    <h2 id="test-ab-titel">Test auswerten</h2>
+    <p class="legende" id="test-hinweis" aria-live="polite"></p>
+    <div class="knopfreihe"><button type="button" class="knopf" id="test-abgeben" disabled>Test auswerten</button><button type="button" class="knopf leise" id="test-neu">Test neu starten</button></div>
+    <p class="rueckmeldung" id="test-ergebnis" aria-live="polite" hidden></p>
+  </section>
   <noscript><p>Für diesen Test muss JavaScript im Browser aktiviert sein.</p></noscript>
   <nav class="weiter" aria-label="Navigation"><a href="../index.html">Zur Übersicht der Reihe</a></nav>
 </article>

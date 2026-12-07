@@ -136,16 +136,22 @@ def baue_reihe(nr, lerntexte, aufgaben, uebungen, modelle, kopftext, training=No
             gesamt = sum(t["punkte"] for t in u["teile"])
             nach = " · ".join(f'<a href="../lerntexte/{s_}.html">{html.escape(n_)}</a>' for s_, n_ in u.get("nachlesen", []))
             inhalt = f"""
-<article class="spalte lerntext">
+<article class="spalte lerntext test-modus">
   <div class="uebung-kopf">{Z.symbol(u["slug"])}<h1>{html.escape(u["titel"])}</h1></div>
   <p class="lead">{html.escape(u["anleitung"])}</p>
   <p class="legende">Insgesamt {gesamt} Punkte. Zum Nachlesen: {nach}</p>
   {teile}
+  <section class="test-abgabe" aria-labelledby="test-ab-titel">
+    <h2 id="test-ab-titel">Test auswerten</h2>
+    <p class="legende" id="test-hinweis" aria-live="polite"></p>
+    <div class="knopfreihe"><button type="button" class="knopf" id="test-abgeben" disabled>Test auswerten</button><button type="button" class="knopf leise" id="test-neu">Test neu starten</button></div>
+    <p class="rueckmeldung" id="test-ergebnis" aria-live="polite" hidden></p>
+  </section>
   <noscript><p>Für diesen Test muss JavaScript im Browser aktiviert sein.</p></noscript>
   <nav class="weiter" aria-label="Navigation"><a href="../index.html">Zur Übersicht der Reihe</a></nav>
 </article>"""
             seite(f"{ordner}/uebungen/{u['slug']}.html", u["titel"], inhalt, reihe=nr,
-                  krumen=[(name, "../index.html"), ("Übungstest", None)], beschreibung=u["kurz"], skripte=["assets/uebungen.js"])
+                  krumen=[(name, "../index.html"), ("Übungstest", None)], beschreibung=u["kurz"], skripte=["assets/uebungen.js", "assets/test.js"])
             continue
         inhalt = f"""
 <article class="spalte lerntext">

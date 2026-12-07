@@ -698,3 +698,10 @@ p.rueckmeldung.schlecht { color: var(--falsch); font-weight: 600; }
 .test-fragen li { margin: 0 0 0.9rem; line-height: 1.9; }
 .test-fragen input { min-width: 12rem; }
 .test-teil figure .bild svg { max-height: 20rem; margin: 0 auto; display: block; }
+/* Übungstest: Teil-Knöpfe erst nach dem Auswerten */
+.test-modus:not(.abgegeben) .test-teil .knopfreihe,
+.test-modus:not(.abgegeben) .test-teil .loesung-sperre { display: none !important; }
+.test-modus.abgegeben .test-teil .knopfreihe button:not(:last-child):first-child { display: none; }
+.test-modus.abgegeben .test-teil .knopfreihe button:last-child { display: none; }
+.test-abgabe { margin: 2.5rem 0 1rem; padding: 1.2rem 1.4rem; border: 2px solid var(--tinte); border-radius: var(--radius); background: var(--flaeche); }
+.test-abgabe .rueckmeldung { margin-top: 0.8rem; font-size: 1.1rem; }

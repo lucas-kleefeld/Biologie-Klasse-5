@@ -689,3 +689,12 @@ p.rueckmeldung.schlecht { color: var(--falsch); font-weight: 600; }
 .mw-balken { height: 1rem; border: 2px solid var(--tinte); border-radius: 999px; overflow: hidden; background: var(--flaeche); }
 .mw-balken i { display: block; height: 100%; background: var(--farbe); transition: width 0.25s; }
 .mw-werte strong { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* Übungstest */
+.test-teil { margin: 2.2rem 0; }
+.test-teil > h2 { display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; align-items: baseline; }
+.test-punkte { font-family: var(--schrift-text); font-size: 0.95rem; font-weight: 700; color: var(--farbe); }
+.test-fragen { padding-left: 1.4rem; }
+.test-fragen li { margin: 0 0 0.9rem; line-height: 1.9; }
+.test-fragen input { min-width: 12rem; }
+.test-teil figure .bild svg { max-height: 20rem; margin: 0 auto; display: block; }

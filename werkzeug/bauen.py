@@ -128,6 +128,25 @@ def baue_reihe(nr, lerntexte, aufgaben, uebungen, modelle, kopftext, training=No
               krumen=[(name, "../index.html"), ("Aufgaben " + str(i + 1), None)], beschreibung="Aufgaben zu " + lt["titel"])
 
     for u in alle_uebungen:
+        if u.get("teile"):
+            teile = "".join(
+                f'<section class="test-teil"><h2>Teil {k}: {html.escape(t["titel"])} <span class="test-punkte">{t["punkte"]} Punkte</span></h2>'
+                + (figuren_einsetzen(f"<!--FIG:{t['figur']}-->") if t.get("figur") else "") + uebung(t["typ"], t["daten"]) + "</section>"
+                for k, t in enumerate(u["teile"], 1))
+            gesamt = sum(t["punkte"] for t in u["teile"])
+            nach = " · ".join(f'<a href="../lerntexte/{s_}.html">{html.escape(n_)}</a>' for s_, n_ in u.get("nachlesen", []))
+            inhalt = f"""
+<article class="spalte lerntext">
+  <div class="uebung-kopf">{Z.symbol(u["slug"])}<h1>{html.escape(u["titel"])}</h1></div>
+  <p class="lead">{html.escape(u["anleitung"])}</p>
+  <p class="legende">Insgesamt {gesamt} Punkte. Zum Nachlesen: {nach}</p>
+  {teile}
+  <noscript><p>Für diesen Test muss JavaScript im Browser aktiviert sein.</p></noscript>
+  <nav class="weiter" aria-label="Navigation"><a href="../index.html">Zur Übersicht der Reihe</a></nav>
+</article>"""
+            seite(f"{ordner}/uebungen/{u['slug']}.html", u["titel"], inhalt, reihe=nr,
+                  krumen=[(name, "../index.html"), ("Übungstest", None)], beschreibung=u["kurz"], skripte=["assets/uebungen.js"])
+            continue
         inhalt = f"""
 <article class="spalte lerntext">
   <div class="uebung-kopf">{Z.symbol(u["slug"])}<h1>{html.escape(u["titel"])}</h1></div>

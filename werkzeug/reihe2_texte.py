@@ -9,7 +9,8 @@ LERNTEXTE = [
 <p class="lead">Ob winziger Chihuahua oder riesige Dogge: Alle Hunde haben denselben Vorfahren, den Wolf. Wie ist das möglich?</p>
 
 <h2>Der Wolf: ein Tier im Rudel</h2>
-<p>Wölfe leben in Familiengruppen, den <span class="fachwort">Rudeln</span>. Ein Rudel besteht meist aus einem Elternpaar und seinen Jungen aus den letzten Jahren. Die Eltern führen das Rudel. Gemeinsam jagen die Wölfe große Beutetiere wie Rehe oder Hirsche, ziehen die Welpen auf und verteidigen ihr Revier. Damit das Zusammenleben klappt, verständigen sie sich mit Lauten, Gerüchen und ihrer <span class="fachwort">Körpersprache</span>.</p>
+<p>Wölfe leben in Familiengruppen, den <span class="fachwort">Rudeln</span>. Ein Rudel besteht meist aus einem Elternpaar und seinen Jungen aus den letzten Jahren. Die Eltern führen das Rudel, sie sind die <span class="fachwort">Leittiere</span>. Gemeinsam jagen die Wölfe große Beutetiere wie Rehe oder Hirsche, ziehen die Welpen auf und verteidigen ihr Revier. Damit das Zusammenleben klappt, verständigen sie sich mit Lauten, Gerüchen und ihrer <span class="fachwort">Körpersprache</span>.</p>
+<p>Wolf und Hund gehören zur Familie der Hunde. Zu dieser Familie zählen auch Fuchs, Schakal und Kojote.</p>
 
 <h2>Wie der Wolf zum Hund wurde</h2>
 <p>Vor mehr als 15 000 Jahren kamen einige Wölfe in die Nähe von Menschen. Dort fanden sie Essensreste. Wölfe, die wenig scheu waren, blieben bei den Menschen. Die Menschen merkten, dass die Tiere nützlich waren: Sie bewachten die Lager und halfen bei der Jagd.</p>
@@ -17,7 +18,7 @@ LERNTEXTE = [
 <!--FIG:wolf_zu_hund-->
 
 <h2>Viele Rassen für viele Aufgaben</h2>
-<p>Später züchteten die Menschen Hunde für bestimmte Aufgaben. Hütehunde treiben Schafherden zusammen, Jagdhunde spüren Wild auf, Wachhunde bewachen Haus und Hof. Dackel wurden für die Jagd im Fuchsbau gezüchtet, deshalb haben sie so kurze Beine. Heute gibt es mehrere hundert <span class="fachwort">Hunderassen</span>. Sie sehen sehr verschieden aus, gehören aber alle zu einer einzigen Tierart.</p>
+<p>Später züchteten die Menschen Hunde für bestimmte Aufgaben. Hütehunde treiben Schafherden zusammen, Jagdhunde spüren Wild auf, Wachhunde bewachen Haus und Hof. Heute arbeiten Hunde auch als Blindenführhunde, als Rettungshunde, die Verschüttete finden, oder als Polizei- und Spürhunde, die Drogen oder Sprengstoff erschnüffeln. Dackel wurden für die Jagd im Fuchsbau gezüchtet, deshalb haben sie so kurze Beine. Heute gibt es mehrere hundert <span class="fachwort">Hunderassen</span>. Sie sehen sehr verschieden aus, gehören aber alle zu einer einzigen Tierart.</p>
 
 <div class="wusstest"><strong>Schon gewusst?</strong>
 <p>Für den Hund ist seine Menschenfamilie sein Rudel. Darum fühlt er sich allein schnell unwohl und braucht klare, freundliche Regeln, an die sich alle in der Familie halten.</p></div>
@@ -51,6 +52,13 @@ LERNTEXTE = [
 <h2>Was der Hund uns sagen will</h2>
 <!--FIG:koerpersprache-->
 <p>Hunde verständigen sich vor allem mit ihrem Körper. Ein freundlicher Hund wedelt locker mit dem Schwanz und hat ein entspanntes Maul. Ein ängstlicher Hund macht sich klein, legt die Ohren an und klemmt den Schwanz ein. Ein drohender Hund zeigt die Zähne, knurrt und sträubt das Fell im Nacken.</p>
+<ul>
+  <li><strong>Entspannt:</strong> Der Körper ist locker, der Schwanz hängt ruhig, das Maul ist geschlossen oder leicht geöffnet.</li>
+  <li><strong>Freundlich und verspielt:</strong> Der Schwanz wedelt, das Maul ist offen. Zum Spielen drückt der Hund oft den Vorderkörper nach unten und streckt das Hinterteil hoch.</li>
+  <li><strong>Ängstlich (Furcht):</strong> Der Hund duckt sich, legt die Ohren an und klemmt den Schwanz ein.</li>
+  <li><strong>Unterwerfung:</strong> Der Hund legt sich auf den Rücken und zeigt seinen Bauch. So zeigt er: Ich will keinen Streit.</li>
+  <li><strong>Drohend (Überlegenheit):</strong> Der Hund macht sich groß, sträubt das Fell, trägt den Schwanz steil und zeigt die Zähne.</li>
+</ul>
 <div class="wusstest"><strong>Sicher mit Hunden umgehen</strong>
 <p>Frag immer zuerst die Besitzerin oder den Besitzer, bevor du einen fremden Hund streichelst. Lass den Hund an deiner Hand schnuppern. Starre einem Hund nicht in die Augen und renne nicht vor ihm weg. Störe Hunde nie beim Fressen oder Schlafen.</p></div>
 
@@ -71,13 +79,24 @@ LERNTEXTE = [
 <h2>Werkzeuge einer Jägerin</h2>
 <ul>
   <li><strong>Krallen:</strong> Beim Gehen zieht die Katze ihre Krallen ein. So bleiben sie scharf, und die weichen <span class="fachwort">Ballen</span> machen ihre Schritte lautlos. Zum Zupacken und Klettern fährt sie die Krallen aus.</li>
-  <li><strong>Augen:</strong> Katzen sehen in der Dämmerung viel besser als wir. Bei Dunkelheit öffnet sich die Pupille weit. Hinter der Netzhaut liegt eine spiegelnde Schicht. Deshalb leuchten Katzenaugen im Scheinwerferlicht.</li>
+  <li><strong>Augen:</strong> Katzen sehen in der Dämmerung viel besser als wir. Bei Dunkelheit öffnet sich die Pupille weit und wird rund, damit viel Licht ins Auge fällt. Bei hellem Licht verengt sie sich zu einem schmalen, senkrechten Schlitz. Hinter der Netzhaut liegt eine spiegelnde Schicht. Deshalb leuchten Katzenaugen im Scheinwerferlicht.</li>
   <li><strong>Schnurrhaare:</strong> Mit ihren Tasthaaren spürt die Katze auch im Dunkeln, ob sie durch eine Lücke passt.</li>
   <li><strong>Gehör:</strong> Ihre Ohren kann sie einzeln drehen. Sie hört sogar das Fiepen von Mäusen.</li>
   <li><strong>Gebiss:</strong> Wie der Hund hat die Katze ein Fleischfressergebiss mit langen Fangzähnen.</li>
 </ul>
 <!--FIG:katze_krallen-->
 <!--FIG:katzenauge-->
+
+<div class="wusstest"><strong>Die wilden Verwandten der Hauskatze</strong>
+<p>Die Hauskatze gehört zur Familie der Katzen. Zu ihren wilden Verwandten gehören:</p>
+<ul>
+  <li><strong>Löwe:</strong> die einzige Katze, die in Gruppen lebt. In einem Löwenrudel jagen vor allem die Weibchen.</li>
+  <li><strong>Tiger:</strong> die größte lebende Katze.</li>
+  <li><strong>Gepard:</strong> das schnellste Landtier. Auf kurzen Strecken schafft er über 100 Kilometer pro Stunde.</li>
+  <li><strong>Leopard</strong> und <strong>Jaguar:</strong> geschickte Kletterer mit geflecktem Fell.</li>
+  <li><strong>Luchs:</strong> eine Katze mit Pinselohren und kurzem Schwanz. Er lebt wieder in einigen deutschen Wäldern.</li>
+  <li><strong>Europäische Wildkatze:</strong> lebt scheu in unseren Wäldern. Sie sieht der Hauskatze ähnlich, ist aber nicht ihr Vorfahre. Das ist die afrikanische Falbkatze.</li>
+</ul></div>
 
 <h2>Hund und Katze im Vergleich</h2>
 <div class="tabelle-scroll"><table>

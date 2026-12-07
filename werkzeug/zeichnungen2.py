@@ -277,3 +277,35 @@ Z.SYMBOLE.update(SYMBOLE)
 for _slug in ["01-vom-wolf-zum-hund", "02-der-hund", "03-die-katze", "04-nutztiere", "05-artgerechte-haltung"]:
     Z.KOEPFE[_slug] = (lambda s=_slug: kopf(s))
 Z.KOPFBILDER[2] = reihe2_kopf
+
+# ---------------------------------------------------------------- Übungstest
+TEST_POSEN = [("A", ("auf", "hoch", "zaehne", "gestraeubt")), ("B", ("auf", "unten", "zu", "normal")),
+              ("C", ("angelegt", "eingeklemmt", "zu", "geduckt")), ("D", ("haengend", "hoch", "offen", "normal"))]
+
+
+def koerpersprache_test():
+    i = ""
+    for k, (b, pose) in enumerate(TEST_POSEN):
+        x = 90 + k * 170
+        i += f'<rect class="s2 f-weiss" x="{x - 80}" y="8" width="160" height="196" rx="14"/>'
+        i += hund_pose(*pose, x=x - 4, y=112, s=0.62)
+        i += f'<circle class="s2 f-gelb" cx="{x}" cy="176" r="15"/>' + text(x, 182, b, "h")
+    return svg("0 0 690 212", i, "Vier Hunde in verschiedenen Stimmungen",
+               "Hund A zeigt die Zähne, das Fell ist gesträubt, der Schwanz steht hoch. Hund B steht ruhig mit hängendem Schwanz und geschlossenem Maul. "
+               "Hund C ist geduckt, die Ohren sind angelegt, der Schwanz ist eingeklemmt. Hund D hat ein offenes Maul und einen hoch wedelnden Schwanz.")
+
+
+def gebiss_test():
+    i = '<rect class="s2 f-weiss" x="10" y="10" width="340" height="250" rx="16"/>' + _kiefer(55, 120, "hund")
+    marken = [("1", 98, 138, 98, 52), ("2", 252, 152, 290, 222), ("3", 70, 152, 40, 222), ("4", 206, 134, 206, 52)]
+    for n, px, py, tx, ty in marken:
+        i += linie(px, py, tx, ty + (14 if ty < 100 else -14)) + f'<circle class="s2 f-gelb" cx="{tx}" cy="{ty}" r="14"/>' + text(tx, ty + 6, n, "h")
+    return svg("0 0 360 270", i, "Gebiss des Hundes mit nummerierten Zähnen",
+               "Schematisches Hundegebiss von der Seite, das Maul zeigt nach links. Nummer 1 zeigt auf den langen, spitzen Zahn vorne im Oberkiefer. "
+               "Nummer 2 zeigt auf die hinteren Zähne. Nummer 3 zeigt auf die kleinen Zähne ganz vorne. Nummer 4 zeigt auf den großen, scharfen Zahn in der Mitte des Oberkiefers.")
+
+
+FIGUREN["koerpersprache_test"] = (koerpersprache_test, "Welche Stimmung zeigt welcher Hund?")
+FIGUREN["gebiss_test"] = (gebiss_test, "Das Gebiss des Hundes (schematisch)")
+SYMBOLE["r2-uebungstest"] = Z.sym_quiz()
+Z.SYMBOLE.update(SYMBOLE)

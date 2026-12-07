@@ -138,7 +138,55 @@ UEBUNGEN = [
 },
 ]
 
+UEBUNGSTEST = {
+"slug": "r2-uebungstest",
+"titel": "Übungstest: Hunde und Katzen",
+"kurz": "Teste dich wie im echten Test, mit vier Teilen",
+"typ": "test",
+"anleitung": "Bearbeite die vier Teile wie in einem echten Test, am besten ohne nachzuschauen. Jeden Teil kannst du erst prüfen, wenn du ihn vollständig bearbeitet hast. Danach siehst du, was richtig ist, und kannst nachlesen, wo du noch üben musst.",
+"teile": [
+ {"titel": "Beantworte die Fragen", "punkte": 8, "typ": "lueckentext", "daten": {"wortspeicher": False, "text":
+  "<ol class='test-fragen'>"
+  "<li>Von welchem Wildtier stammt der Hund ab? [[Wolf|vom Wolf|dem Wolf|Wölfe]]</li>"
+  "<li>Als welche Art von Jäger bezeichnet man den Hund? [[Hetzjäger|Hetzjaeger|Ausdauerjäger|als Hetzjäger]]</li>"
+  "<li>Als welche Art von Jäger bezeichnet man die Katze? [[Schleichjäger|Lauerjäger|Schleichjägerin|Lauerjägerin|Schleichjaeger|Lauerjaeger|als Schleichjäger|als Lauerjäger]]</li>"
+  "<li>Welcher Sinn ist beim Hund am besten ausgeprägt? [[Geruchssinn|Riechen|die Nase|Nase|Geruch|der Geruchssinn]]</li>"
+  "<li>Nenne einen Sinn, der bei der Katze besonders gut ausgeprägt ist. [[Sehsinn|Augen|Sehen|Gehör|Ohren|Hören|Tastsinn|Schnurrhaare|Tasthaare|Hörsinn]]</li>"
+  "<li>Wie heißt eine Gruppe von Wölfen, die zusammen lebt und jagt? [[Rudel|ein Rudel|Wolfsrudel]]</li>"
+  "<li>Wie nennt man die Tiere, die diese Gruppe anführen? [[Leittiere|Leittier|Elterntiere|Eltern|die Eltern|Elternpaar|die Leittiere]]</li>"
+  "<li>Nenne eine Aufgabe, die Hunde für Menschen übernehmen. [[Blindenführhund|Blindenhund|Rettungshund|Polizeihund|Spürhund|Hütehund|Wachhund|Jagdhund|Drogenspürhund|Therapiehund|Assistenzhund|Schafe hüten|Haus bewachen|bewachen|Blinde führen|Verschüttete finden|Drogen finden|jagen|Jagd|hüten|Spurensuche|Lawinenhund]]</li>"
+  "</ol>"}},
+ {"titel": "Körpersprache: Welche Stimmung zeigt welcher Hund?", "punkte": 4, "typ": "zuordnen", "figur": "koerpersprache_test", "daten": {"paare": [
+  {"links": "Hund A", "rechts": "drohend (Überlegenheit)"},
+  {"links": "Hund B", "rechts": "entspannt"},
+  {"links": "Hund C", "rechts": "ängstlich (Furcht)"},
+  {"links": "Hund D", "rechts": "freundlich und verspielt"}]}},
+ {"titel": "Richtig oder falsch?", "punkte": 12, "typ": "sortieren", "daten": {"kategorien": ["richtig", "falsch"], "eintraege": [
+  {"text": "Der Tiger ist die größte lebende Katze.", "kategorie": "richtig"},
+  {"text": "Die Hauskatze stammt von der afrikanischen Falbkatze ab.", "kategorie": "richtig"},
+  {"text": "Der Gepard ist das schnellste Landtier.", "kategorie": "richtig"},
+  {"text": "Im Dunkeln wird die Pupille der Katze groß und rund.", "kategorie": "richtig"},
+  {"text": "Mit ihren Schnurrhaaren kann die Katze tasten.", "kategorie": "richtig"},
+  {"text": "Fuchs und Schakal gehören zur Familie der Hunde.", "kategorie": "richtig"},
+  {"text": "Bei hellem Licht wird die Pupille der Katze groß und rund.", "kategorie": "falsch"},
+  {"text": "Katzen verfolgen ihre Beute über weite Strecken, bis sie erschöpft ist.", "kategorie": "falsch"},
+  {"text": "Löwen leben wie Hauskatzen meistens allein.", "kategorie": "falsch"},
+  {"text": "Hunde können ihre Krallen einziehen.", "kategorie": "falsch"},
+  {"text": "Die Hauskatze stammt vom Luchs ab.", "kategorie": "falsch"},
+  {"text": "Ein wedelnder Schwanz bedeutet beim Hund immer Freude.", "kategorie": "falsch"}]}},
+ {"titel": "Das Gebiss des Hundes: Schreibe die Namen der Zähne auf", "punkte": 4, "typ": "lueckentext", "figur": "gebiss_test", "daten": {"wortspeicher": False, "text":
+  "<ol class='test-fragen'>"
+  "<li>Zahn 1: [[Fangzahn|Fangzähne|Eckzahn|Eckzähne|Fangzaehne|Eckzaehne]]</li>"
+  "<li>Zahn 2: [[Backenzähne|Backenzahn|Backenzaehne|Mahlzähne|Mahlzahn]]</li>"
+  "<li>Zahn 3: [[Schneidezähne|Schneidezahn|Schneidezaehne]]</li>"
+  "<li>Zahn 4: [[Reißzahn|Reißzähne|Reisszahn|Reisszähne|Reisszaehne]]</li>"
+  "</ol>"}},
+],
+"nachlesen": [("01-vom-wolf-zum-hund", "Vom Wolf zum Hund"), ("02-der-hund", "Der Hund"), ("03-die-katze", "Die Katze")],
+}
+
 TRAINING = [
+UEBUNGSTEST,
 {
 "slug": "r2-fachbegriffe",
 "titel": "Fachbegriffe: Haustiere und Nutztiere",

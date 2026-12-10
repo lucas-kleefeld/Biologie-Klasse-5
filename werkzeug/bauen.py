@@ -58,7 +58,7 @@ def liste(eintraege, ordner, mit_nr=True):
     zeilen = []
     for i, e in enumerate(eintraege):
         nr = f'<span class="nr">{i + 1}</span>' if mit_nr else ""
-        zeilen.append(f'<li><a href="{ordner}/{e["slug"]}.html"><span class="kachel">{Z.symbol(e["slug"])}{nr}</span>'
+        zeilen.append(f'<li><a href="{ordner}/{e["slug"]}.html"><span class="kachel">{Z.symbol(e.get("symbol_name", e["slug"]))}{nr}</span>'
                       f'<span class="titel">{html.escape(e["titel"])}</span><span class="info">{html.escape(e["kurz"])}</span></a></li>')
     return '<ul class="liste zweispaltig">' + "".join(zeilen) + "</ul>"
 
@@ -76,7 +76,7 @@ def gesperrt(nr, text):
           reihe=nr, krumen=[(name, None)], beschreibung=f"Unterrichtsreihe {name}")
 
 
-def baue_reihe(nr, lerntexte, aufgaben, uebungen, modelle, kopftext, training=None, training_text="", vorwort="", training_titel="Wiederholen und vertiefen"):
+def baue_reihe(nr, lerntexte, aufgaben, uebungen, modelle, kopftext, training=None, training_text="", vorwort="", training_titel="Wiederholen und vertiefen", infotexte=None, infotexte_titel="Infotexte", infotexte_text=""):
     ordner, name = REIHEN[nr]
     alle_uebungen = uebungen + (training or [])
     if nr not in FREI:
@@ -174,6 +174,24 @@ def baue_reihe(nr, lerntexte, aufgaben, uebungen, modelle, kopftext, training=No
         seite(f"{ordner}/modelle/{m['slug']}.html", m["titel"], inhalt, reihe=nr,
               krumen=[(name, "../index.html"), ("Modell", None)], beschreibung=m["kurz"], skripte=m.get("skripte", []))
 
+    for i, it in enumerate(infotexte or []):
+        vor = infotexte[i - 1] if i > 0 else None
+        nach = infotexte[i + 1] if i < len(infotexte) - 1 else None
+        links = [f'<a href="{vor["slug"]}.html">Zurück: {html.escape(vor["titel"])}</a>' if vor else '<span></span>',
+                 f'<a href="{nach["slug"]}.html">Weiter: {html.escape(nach["titel"])}</a>' if nach else '<a href="../index.html">Zur Übersicht der Reihe</a>']
+        inhalt = f"""
+<article class="spalte lerntext">
+  <div class="uebung-kopf">{Z.symbol(it.get("symbol_name", it["slug"]))}<h1>{html.escape(it["titel"])}</h1></div>
+{it["inhalt"]}
+  <div class="knopfreihe nicht-drucken">
+    <a class="knopf" href="../../praesentieren.html">So gelingt eure Präsentation</a>
+    <button class="knopf leise" type="button" onclick="window.print()">Infotext drucken</button>
+  </div>
+  <nav class="weiter" aria-label="Weitere Infotexte">{links[0]}{links[1]}</nav>
+</article>"""
+        seite(f"{ordner}/infotexte/{it['slug']}.html", it["titel"], inhalt, reihe=nr,
+              krumen=[(name, "../index.html"), ("Infotext", None)], beschreibung=it["kurz"], skripte=["assets/fassung.js"])
+
     aufg = [{"slug": lt["slug"], "titel": lt["titel"], "kurz": f'{len(aufgaben[lt["slug"]])} Aufgaben, druckbar als Arbeitsblatt'} for lt in lerntexte]
     modelle_k = [dict(m, titel=kurztitel(m["titel"])) for m in modelle]
     training_html = ""
@@ -189,7 +207,12 @@ def baue_reihe(nr, lerntexte, aufgaben, uebungen, modelle, kopftext, training=No
     <p class="hinweis">In dieser Reihenfolge lesen. Jeder Text baut auf dem vorherigen auf.</p>
     {liste(lerntexte, "lerntexte")}
   </section>
-  <section class="bereich" aria-labelledby="b-mo">
+{(f'''  <section class="bereich" aria-labelledby="b-it">
+    <h2 id="b-it">{infotexte_titel}</h2>
+    <p class="hinweis">{infotexte_text} <a href="../praesentieren.html">So gelingt eure Präsentation</a></p>
+    {liste(infotexte, "infotexte", mit_nr=False)}
+  </section>
+''' if infotexte else "")}  <section class="bereich" aria-labelledby="b-mo">
     <h2 id="b-mo">Modelle</h2>
     <p class="hinweis">Zum Ausprobieren und Verstehen.</p>
     {liste(modelle_k, "modelle", mit_nr=False)}
@@ -255,11 +278,33 @@ KOPFTEXTE = {
     1: ("Was Leben ausmacht und wie Biologinnen und Biologen arbeiten: beobachten, forschen, zeichnen, ordnen und bestimmen.",
         "Wiederhole die wichtigsten Inhalte der Reihe: Fachbegriffe, Bodentiere und das Erklären in ganzen Sätzen."),
 }
+from reihe2_infotexte import INFOTEXTE as IT2
+import praesentieren as P
+INFOTEXTE_REIHE = {
+    2: (IT2, "Infotexte zu Nutztieren",
+        "Ein Infotext zu jedem Nutztier als Grundlage für eure Präsentationen. Jeden Text gibt es ausführlich oder in einfacher Sprache."),
+}
+seite("praesentieren.html", "So gelingt eure Präsentation", P.inhalt([
+    ("Titelfolie", "Name des Tieres, ein großes Bild, eure Namen"),
+    ("Gliederung", "Worüber sprecht ihr?"),
+    ("Herkunft", "Von welchem wilden Tier stammt es ab?"),
+    ("Aussehen und Körperbau", ""),
+    ("Ernährung", "Was frisst das Tier?"),
+    ("Fortpflanzung", "Männchen, Weibchen und Jungtier"),
+    ("Haltung", "Wo und wie lebt das Tier?"),
+    ("Nutzen für den Menschen", "Welche Produkte bekommen wir?"),
+    ("Wusstest du?", "Etwas Spannendes zum Schluss"),
+    ("Das Wichtigste", "zwei bis drei Sätze und eine Quizfrage an die Klasse"),
+    ("Quellen", "Woher sind eure Infos und Bilder?"),
+], "euer Thema"), krumen=[("So gelingt eure Präsentation", None)], beschreibung="Worauf es bei einer Präsentation mit Vortrag ankommt")
+
 for _nr in REIHEN:
     if _nr in DATEN:
         _t, _r = DATEN[_nr]
         kopf, ttext = KOPFTEXTE.get(_nr) or (_r.KOPFTEXT, _r.TRAINING_TEXT)
-        baue_reihe(_nr, _t.LERNTEXTE, _r.AUFGABEN, _r.UEBUNGEN, _r.MODELLE, kopf, training=_r.TRAINING, training_text=ttext)
+        _it = INFOTEXTE_REIHE.get(_nr)
+        baue_reihe(_nr, _t.LERNTEXTE, _r.AUFGABEN, _r.UEBUNGEN, _r.MODELLE, kopf, training=_r.TRAINING, training_text=ttext,
+                   infotexte=_it[0] if _it else None, infotexte_titel=_it[1] if _it else "", infotexte_text=_it[2] if _it else "")
     elif _nr in FREI:
         gesperrt(_nr, "Diese Reihe wird gerade vorbereitet. Bald findest du hier Lerntexte, Übungen und Modelle.")
     else:

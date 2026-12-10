@@ -705,3 +705,16 @@ p.rueckmeldung.schlecht { color: var(--falsch); font-weight: 600; }
 .test-modus.abgegeben .test-teil .knopfreihe button:last-child { display: none; }
 .test-abgabe { margin: 2.5rem 0 1rem; padding: 1.2rem 1.4rem; border: 2px solid var(--tinte); border-radius: var(--radius); background: var(--flaeche); }
 .test-abgabe .rueckmeldung { margin-top: 0.8rem; font-size: 1.1rem; }
+
+/* Infotexte: Umschalter ausführlich / einfache Sprache */
+.fassung-wahl { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 1.6rem; }
+.fassung-wahl .knopf[aria-pressed="false"] { background: transparent; color: var(--tinte); box-shadow: none; }
+.fassung[hidden] { display: none; }
+.familie td, .familie th { text-align: center; }
+
+/* Anleitung Präsentieren */
+.checkliste { list-style: none; padding-left: 0; }
+.checkliste li { margin: .35rem 0; }
+.checkliste label { display: flex; gap: .6rem; align-items: flex-start; cursor: pointer; }
+.checkliste input { width: 1.2rem; height: 1.2rem; margin-top: .2rem; flex: none; }
+.folienplan li { margin: .3rem 0; }

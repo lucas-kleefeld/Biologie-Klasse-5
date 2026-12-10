@@ -285,17 +285,14 @@ INFOTEXTE_REIHE = {
         "Ein Infotext zu jedem Nutztier als Grundlage für eure Präsentationen. Jeden Text gibt es ausführlich oder in einfacher Sprache."),
 }
 seite("praesentieren.html", "So gelingt eure Präsentation", P.inhalt([
-    ("Titelfolie", "Name des Tieres, ein großes Bild, eure Namen"),
-    ("Gliederung", "Worüber sprecht ihr?"),
-    ("Herkunft", "Von welchem wilden Tier stammt es ab?"),
-    ("Aussehen und Körperbau", ""),
-    ("Ernährung", "Was frisst das Tier?"),
-    ("Fortpflanzung", "Männchen, Weibchen und Jungtier"),
-    ("Haltung", "Wo und wie lebt das Tier?"),
-    ("Nutzen für den Menschen", "Welche Produkte bekommen wir?"),
-    ("Wusstest du?", "Etwas Spannendes zum Schluss"),
-    ("Das Wichtigste", "zwei bis drei Sätze und eine Quizfrage an die Klasse"),
-    ("Quellen", "Woher sind eure Infos und Bilder?"),
+    ("Titelfolie", "Tier, Bild, eure Namen"),
+    ("Herkunft und Aussehen", ""),
+    ("Ernährung", ""),
+    ("Fortpflanzung", "Männchen, Weibchen, Jungtier"),
+    ("Haltung", ""),
+    ("Nutzen für den Menschen", ""),
+    ("Wusstest du?", "und eine Quizfrage"),
+    ("Quellen", ""),
 ], "euer Thema"), krumen=[("So gelingt eure Präsentation", None)], beschreibung="Worauf es bei einer Präsentation mit Vortrag ankommt")
 
 for _nr in REIHEN:

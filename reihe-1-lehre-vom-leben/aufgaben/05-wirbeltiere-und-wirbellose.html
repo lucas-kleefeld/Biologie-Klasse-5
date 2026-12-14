@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(34 32) scale(0.42)"><path class="s f-blau-weich" d="M-38 0 L -62 -20 L -56 0 L -62 20 Z"/><path class="s f-blau" d="M-44 0 C -30 -26, 26 -30, 50 -4 C 54 0, 54 2, 50 6 C 26 30, -30 26, -44 0 Z"/><path class="s f-blau-weich" d="M-6 -22 C 0 -36, 16 -34, 20 -24 Z M 0 20 L 10 32 L 16 20 Z"/><path class="s2" fill="none" d="M28 -16 C 22 -6, 22 8, 28 16"/><circle class="s f-weiss" cx="38" cy="-6" r="5"/><circle class="d" cx="39" cy="-6" r="2.4"/><path class="s2" fill="none" opacity=".5" d="M-20 -8 q 6 6 0 12 M -6 -10 q 6 8 0 16 M 8 -10 q 6 8 0 16"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 5 · Biologie: die Lehre vom Leben · Arbeitsblatt</span>
+  <span class="db-h">Ordnung in der Vielfalt: Wirbeltiere und Wirbellose</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Tiere werden nach gemeinsamen Merkmalen geordnet. Wirbeltiere haben ein Innenskelett mit Wirbelsäule. Zu ihnen gehören Fische, Amphibien, Reptilien, Vögel und Säugetiere. Tiere ohne Wirbelsäule heißen Wirbellose, zum Beispiel Insekten, Spinnen, Schnecken und Regenwürmer. Die meisten Tierarten sind Wirbellose.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Merkmal</li><li>Wirbeltiere</li><li>Innenskelett</li><li>Wirbelsäule</li><li>Wirbellose</li><li>Außenskelett</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(34 32) scale(0.42)"><path class="s f-blau-weich" d="M-38 0 L -62 -20 L -56 0 L -62 20 Z"/><path class="s f-blau" d="M-44 0 C -30 -26, 26 -30, 50 -4 C 54 0, 54 2, 50 6 C 26 30, -30 26, -44 0 Z"/><path class="s f-blau-weich" d="M-6 -22 C 0 -36, 16 -34, 20 -24 Z M 0 20 L 10 32 L 16 20 Z"/><path class="s2" fill="none" d="M28 -16 C 22 -6, 22 8, 28 16"/><circle class="s f-weiss" cx="38" cy="-6" r="5"/><circle class="d" cx="39" cy="-6" r="2.4"/><path class="s2" fill="none" opacity=".5" d="M-20 -8 q 6 6 0 12 M -6 -10 q 6 8 0 16 M 8 -10 q 6 8 0 16"/></g></svg><h1>Aufgaben: Ordnung in der Vielfalt: Wirbeltiere und Wirbellose</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/05-wirbeltiere-und-wirbellose.html">Ordnung in der Vielfalt: Wirbeltiere und Wirbellose</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

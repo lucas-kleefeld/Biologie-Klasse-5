@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 32) scale(0.6)"><path class="s f-sand" d="M-44 4 C -46 -20, -14 -30, 10 -26 C 36 -22, 50 -6, 44 12 C 38 28, 4 30, -16 26 C -34 22, -42 16, -44 4 Z"/><path class="s2" fill="none" d="M-27 -8 q 3 -3 6 0"/><path class="s2" fill="none" d="M1 -14 q 3 -3 6 0"/><path class="s2" fill="none" d="M21 4 q 3 -3 6 0"/><path class="s2" fill="none" d="M-11 14 q 3 -3 6 0"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 5 · Nutzpflanzen · Arbeitsblatt</span>
+  <span class="db-h">Die Kartoffel: eine Knolle aus Südamerika</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Die Kartoffel stammt aus Südamerika. Ihre Knollen sind verdickte unterirdische Sprossachsen, in denen sie Stärke speichert. Aus den Augen der Knolle wachsen neue Pflanzen: Das ist ungeschlechtliche Vermehrung. Die grünen Teile der Pflanze sind giftig. Stärke weist man mit Iod-Kaliumiodid-Lösung nach: Sie färbt sich blauschwarz.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Ausläufer</li><li>Knollen</li><li>Augen</li><li>Saatkartoffeln</li><li>Ungeschlechtliche Vermehrung</li><li>Iod-Kaliumiodid-Lösung</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 32) scale(0.6)"><path class="s f-sand" d="M-44 4 C -46 -20, -14 -30, 10 -26 C 36 -22, 50 -6, 44 12 C 38 28, 4 30, -16 26 C -34 22, -42 16, -44 4 Z"/><path class="s2" fill="none" d="M-27 -8 q 3 -3 6 0"/><path class="s2" fill="none" d="M1 -14 q 3 -3 6 0"/><path class="s2" fill="none" d="M21 4 q 3 -3 6 0"/><path class="s2" fill="none" d="M-11 14 q 3 -3 6 0"/></g></svg><h1>Aufgaben: Die Kartoffel: eine Knolle aus Südamerika</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/02-kartoffel.html">Die Kartoffel: eine Knolle aus Südamerika</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

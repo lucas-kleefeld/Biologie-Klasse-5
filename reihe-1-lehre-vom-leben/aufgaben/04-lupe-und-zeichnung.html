@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(26 28) rotate(30) scale(0.42)"><rect class="s f-braun" x="34" y="-8" width="56" height="16" rx="8"/><circle class="s f-blau-weich" cx="0" cy="0" r="36" opacity=".85"/><circle class="s" cx="0" cy="0" r="36" fill="none" stroke-width="6"/><path class="f-weiss" opacity=".8" d="M-22 -14 A 26 26 0 0 1 -6 -26 L -4 -20 A 20 20 0 0 0 -16 -10 Z"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 5 · Biologie: die Lehre vom Leben · Arbeitsblatt</span>
+  <span class="db-h">Genau hinsehen: Lupe und biologische Zeichnung</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Mit einer Lupe sieht man kleine Dinge vergrößert. Man hält sie dicht ans Auge und führt den Gegenstand heran. Eine biologische Zeichnung wird mit Bleistift, groß, ohne Farbe und Schatten angefertigt. Sie hat eine Überschrift, eine Angabe der Vergrößerung und eine Beschriftung mit geraden Linien.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Lupe</li><li>Becherlupen</li><li>Biologischen Zeichnung</li><li>Steckbrief</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(26 28) rotate(30) scale(0.42)"><rect class="s f-braun" x="34" y="-8" width="56" height="16" rx="8"/><circle class="s f-blau-weich" cx="0" cy="0" r="36" opacity=".85"/><circle class="s" cx="0" cy="0" r="36" fill="none" stroke-width="6"/><path class="f-weiss" opacity=".8" d="M-22 -14 A 26 26 0 0 1 -6 -26 L -4 -20 A 20 20 0 0 0 -16 -10 Z"/></g></svg><h1>Aufgaben: Genau hinsehen: Lupe und biologische Zeichnung</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/04-lupe-und-zeichnung.html">Genau hinsehen: Lupe und biologische Zeichnung</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

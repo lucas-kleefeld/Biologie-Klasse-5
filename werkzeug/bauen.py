@@ -307,3 +307,8 @@ for _nr in REIHEN:
     else:
         gesperrt(_nr, "Diese Reihe ist noch nicht freigeschaltet. Deine Lehrkraft schaltet sie frei, sobald ihr im Unterricht damit anfangt.")
 print("fertig")
+
+
+# Arbeitsblätter: Druckfassung auf einer A4-Seite
+import druckblatt
+druckblatt.alle()

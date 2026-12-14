@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 34) scale(0.5)"><path class="s f-gelb" d="M24 34 C 50 34, 60 20, 52 6 C 48 0, 40 6, 44 14 C 46 20, 40 26, 26 26"/><path class="s f-gelb" d="M-28 34 C -34 10, -26 -10, -14 -18 L 14 -18 C 26 -10, 34 10, 28 34 Z"/><path class="s f-gelb" d="M-26 -26 L -24 -52 L -10 -40 C -4 -42, 4 -42, 10 -40 L 24 -52 L 26 -26 C 26 -10, 14 -4, 0 -4 C -14 -4, -26 -10, -26 -26 Z"/><path class="s2 k-bernstein" fill="none" d="M-16 4 l 8 2 M -18 14 l 8 2 M 16 4 l -8 2 M 18 14 l -8 2"/><ellipse class="s f-gruen" cx="-10" cy="-26" rx="5" ry="6"/><ellipse class="s f-gruen" cx="10" cy="-26" rx="5" ry="6"/><path class="d" d="M-10 -31 v 10 M 10 -31 v 10" style="stroke:var(--tinte)" stroke-width="2"/><path class="s f-rosa" d="M-3 -18 h 6 l -3 4 Z"/><path class="s2" fill="none" d="M-6 -14 q 6 6 12 0 M -14 -16 l -18 -2 M -14 -13 l -18 4 M 14 -16 l 18 -2 M 14 -13 l 18 4"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 5 · Haustiere und Nutztiere · Arbeitsblatt</span>
+  <span class="db-h">Die Katze: eine Schleichjägerin</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Die Katze ist ein Schleichjäger. Sie hat einziehbare Krallen, weiche Ballen, Augen, die in der Dämmerung sehr gut sehen, Schnurrhaare zum Tasten und ein feines Gehör. Anders als der Hund lebt sie meist als Einzelgänger.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Schleichjäger</li><li>Lauerjäger</li><li>Ballen</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 34) scale(0.5)"><path class="s f-gelb" d="M24 34 C 50 34, 60 20, 52 6 C 48 0, 40 6, 44 14 C 46 20, 40 26, 26 26"/><path class="s f-gelb" d="M-28 34 C -34 10, -26 -10, -14 -18 L 14 -18 C 26 -10, 34 10, 28 34 Z"/><path class="s f-gelb" d="M-26 -26 L -24 -52 L -10 -40 C -4 -42, 4 -42, 10 -40 L 24 -52 L 26 -26 C 26 -10, 14 -4, 0 -4 C -14 -4, -26 -10, -26 -26 Z"/><path class="s2 k-bernstein" fill="none" d="M-16 4 l 8 2 M -18 14 l 8 2 M 16 4 l -8 2 M 18 14 l -8 2"/><ellipse class="s f-gruen" cx="-10" cy="-26" rx="5" ry="6"/><ellipse class="s f-gruen" cx="10" cy="-26" rx="5" ry="6"/><path class="d" d="M-10 -31 v 10 M 10 -31 v 10" style="stroke:var(--tinte)" stroke-width="2"/><path class="s f-rosa" d="M-3 -18 h 6 l -3 4 Z"/><path class="s2" fill="none" d="M-6 -14 q 6 6 12 0 M -14 -16 l -18 -2 M -14 -13 l -18 4 M 14 -16 l 18 -2 M 14 -13 l 18 4"/></g></svg><h1>Aufgaben: Die Katze: eine Schleichjägerin</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/03-die-katze.html">Die Katze: eine Schleichjägerin</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

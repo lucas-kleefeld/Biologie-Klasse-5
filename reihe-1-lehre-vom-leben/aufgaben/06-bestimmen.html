@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 32) scale(0.5)"><path class="s2" fill="none" d="M-6.0 -4.0 L -9.6 -16.1 L -20.0 -26.0"/><path class="s2" fill="none" d="M-6.0 4.0 L -9.6 16.1 L -20.0 26.0"/><path class="s2" fill="none" d="M2.0 -4.0 L 2.0 -16.1 L -6.0 -26.0"/><path class="s2" fill="none" d="M2.0 4.0 L 2.0 16.1 L -6.0 26.0"/><path class="s2" fill="none" d="M10.0 -4.0 L 13.6 -16.1 L 24.0 -26.0"/><path class="s2" fill="none" d="M10.0 4.0 L 13.6 16.1 L 24.0 26.0"/><path class="s2" fill="none" d="M34 -4 q 10 -16 22 -16 M34 4 q 10 16 22 16"/><ellipse class="s f-sand" cx="-26" cy="0" rx="18" ry="12"/><ellipse class="s f-sand" cx="2" cy="0" rx="11" ry="6"/><ellipse class="s f-sand" cx="26" cy="0" rx="10" ry="9"/><circle class="d" cx="30" cy="-4" r="2"/><circle class="d" cx="30" cy="4" r="2"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 5 · Biologie: die Lehre vom Leben · Arbeitsblatt</span>
+  <span class="db-h">Tiere bestimmen mit dem Bestimmungsschlüssel</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Mit einem Bestimmungsschlüssel kann man Lebewesen bestimmen. Er besteht aus Fragen zu gut sichtbaren Merkmalen, die man mit ja oder nein beantwortet. Man beginnt immer bei der ersten Frage und folgt Schritt für Schritt den Antworten.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Bestimmungsschlüssel</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 32) scale(0.5)"><path class="s2" fill="none" d="M-6.0 -4.0 L -9.6 -16.1 L -20.0 -26.0"/><path class="s2" fill="none" d="M-6.0 4.0 L -9.6 16.1 L -20.0 26.0"/><path class="s2" fill="none" d="M2.0 -4.0 L 2.0 -16.1 L -6.0 -26.0"/><path class="s2" fill="none" d="M2.0 4.0 L 2.0 16.1 L -6.0 26.0"/><path class="s2" fill="none" d="M10.0 -4.0 L 13.6 -16.1 L 24.0 -26.0"/><path class="s2" fill="none" d="M10.0 4.0 L 13.6 16.1 L 24.0 26.0"/><path class="s2" fill="none" d="M34 -4 q 10 -16 22 -16 M34 4 q 10 16 22 16"/><ellipse class="s f-sand" cx="-26" cy="0" rx="18" ry="12"/><ellipse class="s f-sand" cx="2" cy="0" rx="11" ry="6"/><ellipse class="s f-sand" cx="26" cy="0" rx="10" ry="9"/><circle class="d" cx="30" cy="-4" r="2"/><circle class="d" cx="30" cy="4" r="2"/></g></svg><h1>Aufgaben: Tiere bestimmen mit dem Bestimmungsschlüssel</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/06-bestimmen.html">Tiere bestimmen mit dem Bestimmungsschlüssel</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

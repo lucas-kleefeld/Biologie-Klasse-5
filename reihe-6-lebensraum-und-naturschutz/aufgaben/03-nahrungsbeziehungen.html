@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(28 32) scale(0.4)"><circle class="s f-gruen" cx="-40" cy="0.0" r="9"/><circle class="s f-gruen" cx="-27" cy="2.5" r="9"/><circle class="s f-gruen" cx="-14" cy="3.9" r="9"/><circle class="s f-gruen" cx="-1" cy="3.6" r="9"/><circle class="s f-gruen" cx="12" cy="1.8" r="9"/><circle class="s f-gruen" cx="25" cy="-0.8" r="9"/><circle class="s f-gruen" cx="38" cy="-3.0" r="9"/><circle class="s f-gruen" cx="52" cy="-2" r="11"/><circle class="d" cx="56" cy="-5" r="2"/><path class="s2" fill="none" d="M54 -12 l 4 -10 M 48 -12 l -2 -10"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 5 · Lebensraum vor der Haustür und Naturschutz · Arbeitsblatt</span>
+  <span class="db-h">Fressen und gefressen werden</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Eine Nahrungskette zeigt, wer wen frisst. Sie beginnt immer mit einer Pflanze, dem Produzenten. Tiere sind Konsumenten. Viele Nahrungsketten bilden zusammen ein Nahrungsnetz. Zersetzer wie Regenwürmer, Pilze und Bakterien bauen tote Lebewesen ab und machen daraus Humus mit Mineralstoffen für die Pflanzen.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Nahrungskette</li><li>Produzenten</li><li>Konsumenten</li><li>Nahrungsnetz</li><li>Zersetzer</li><li>Humus</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(28 32) scale(0.4)"><circle class="s f-gruen" cx="-40" cy="0.0" r="9"/><circle class="s f-gruen" cx="-27" cy="2.5" r="9"/><circle class="s f-gruen" cx="-14" cy="3.9" r="9"/><circle class="s f-gruen" cx="-1" cy="3.6" r="9"/><circle class="s f-gruen" cx="12" cy="1.8" r="9"/><circle class="s f-gruen" cx="25" cy="-0.8" r="9"/><circle class="s f-gruen" cx="38" cy="-3.0" r="9"/><circle class="s f-gruen" cx="52" cy="-2" r="11"/><circle class="d" cx="56" cy="-5" r="2"/><path class="s2" fill="none" d="M54 -12 l 4 -10 M 48 -12 l -2 -10"/></g></svg><h1>Aufgaben: Fressen und gefressen werden</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/03-nahrungsbeziehungen.html">Fressen und gefressen werden</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

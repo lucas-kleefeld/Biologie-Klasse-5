@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 34) scale(0.5)"><path class="s f-gruen" d="M-50 30 C -60 10, -40 4, -30 14 L -14 30 Z M 50 30 C 60 10, 40 4, 30 14 L 14 30 Z"/><path class="s f-gruen" d="M-40 26 C -46 -10, -20 -30, 0 -30 C 20 -30, 46 -10, 40 26 C 20 34, -20 34, -40 26 Z"/><path class="s f-gruen-weich" d="M-24 24 C -20 8, 20 8, 24 24 C 10 30, -10 30, -24 24 Z"/><circle class="s f-gruen" cx="-18" cy="-28" r="11"/><circle class="s f-gruen" cx="18" cy="-28" r="11"/><circle class="d" cx="-18" cy="-28" r="5"/><circle class="d" cx="18" cy="-28" r="5"/><circle class="f-weiss" cx="-16" cy="-30" r="1.6"/><circle class="f-weiss" cx="20" cy="-30" r="1.6"/><path class="s2" fill="none" d="M-14 -8 Q 0 2 14 -8"/><path class="s f-gruen" d="M-30 26 l -8 8 l 6 0 l 2 -4 l 2 4 l 6 0 Z M 30 26 l 8 8 l -6 0 l -2 -4 l -2 4 l -6 0 Z"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 5 · Wirbeltiere in ihren Lebensräumen · Arbeitsblatt</span>
+  <span class="db-h">Amphibien: zwischen Wasser und Land</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Amphibien leben im Wasser und an Land. Aus dem Laich schlüpfen Kaulquappen, die mit Kiemen atmen. In der Metamorphose wachsen Beine, Lungen bilden sich und der Schwanz verschwindet. Erwachsene Amphibien atmen mit Lungen und über die feuchte Haut. Sie sind wechselwarm und stehen unter Naturschutz.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Kaulquappen</li><li>Metamorphose</li><li>Lungen</li><li>Hautatmung</li><li>Wechselwarm</li><li>Winterstarre</li><li>Krötenzäune</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 34) scale(0.5)"><path class="s f-gruen" d="M-50 30 C -60 10, -40 4, -30 14 L -14 30 Z M 50 30 C 60 10, 40 4, 30 14 L 14 30 Z"/><path class="s f-gruen" d="M-40 26 C -46 -10, -20 -30, 0 -30 C 20 -30, 46 -10, 40 26 C 20 34, -20 34, -40 26 Z"/><path class="s f-gruen-weich" d="M-24 24 C -20 8, 20 8, 24 24 C 10 30, -10 30, -24 24 Z"/><circle class="s f-gruen" cx="-18" cy="-28" r="11"/><circle class="s f-gruen" cx="18" cy="-28" r="11"/><circle class="d" cx="-18" cy="-28" r="5"/><circle class="d" cx="18" cy="-28" r="5"/><circle class="f-weiss" cx="-16" cy="-30" r="1.6"/><circle class="f-weiss" cx="20" cy="-30" r="1.6"/><path class="s2" fill="none" d="M-14 -8 Q 0 2 14 -8"/><path class="s f-gruen" d="M-30 26 l -8 8 l 6 0 l 2 -4 l 2 4 l 6 0 Z M 30 26 l 8 8 l -6 0 l -2 -4 l -2 4 l -6 0 Z"/></g></svg><h1>Aufgaben: Amphibien: zwischen Wasser und Land</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/02-amphibien.html">Amphibien: zwischen Wasser und Land</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>

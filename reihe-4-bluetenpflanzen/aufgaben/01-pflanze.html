@@ -16,12 +16,20 @@
   </header>
   <main id="inhalt">
 
-<article class="spalte lerntext">
+<article class="spalte lerntext druckblatt"><!--druckblatt-->
+<header class="db-kopf db-nur-druck">
+  <div class="db-symbol"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 20) scale(0.4)"><path class="s2 k-gruen" fill="none" stroke-width="4" d="M0 0 C 2 30, -2 60, 0 90"/><g transform="translate(-16 54) rotate(-50) scale(0.6)"><path class="s f-gruen" d="M0 30 C -22 10, -20 -20, 0 -34 C 20 -20, 22 10, 0 30 Z"/><path class="s2 k-gruen" fill="none" d="M0 34 V -26 M0 0 L -10 -10 M0 12 L 10 2 M 0 -12 L 8 -20"/></g><g transform="translate(14 70) rotate(50) scale(0.55)"><path class="s f-gruen" d="M0 30 C -22 10, -20 -20, 0 -34 C 20 -20, 22 10, 0 30 Z"/><path class="s2 k-gruen" fill="none" d="M0 34 V -26 M0 0 L -10 -10 M0 12 L 10 2 M 0 -12 L 8 -20"/></g><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(0 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(60 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(120 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(180 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(240 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(300 0 0)"/><circle class="s f-gelb" cx="0" cy="0" r="10"/></g></svg></div>
+  <div class="db-titel"><span class="db-reihe">Biologie Klasse 5 · Blütenpflanzen · Arbeitsblatt</span>
+  <span class="db-h">Aufbau einer Blütenpflanze</span></div>
+  <div class="db-name"><span>Name: <i></i></span><span>Klasse: <i class="kurz"></i> Datum: <i class="kurz"></i></span></div>
+</header>
+<section class="db-wissen db-nur-druck mit-begriffe"><div class="db-merke"><strong>Das Wichtigste</strong><p>Blütenpflanzen bestehen aus Wurzel, Sprossachse, Laubblättern und Blüte. Die Wurzel verankert die Pflanze und nimmt Wasser und Mineralstoffe auf. Die Sprossachse trägt und leitet. In den Laubblättern stellt die Pflanze mithilfe von Licht ihre Nährstoffe her. Die Blüte dient der Fortpflanzung.</p></div><div class="db-begriffe"><strong>Fachbegriffe</strong><ul><li>Grundorganen</li><li>Wurzelhaare</li></ul></div></section>
+<p class="db-auftrag db-nur-druck">Bearbeite die Aufgaben. Nutze den Lerntext und den Kasten „Das Wichtigste“.</p>
   <div class="uebung-kopf"><svg class="ill symbol" viewBox="0 0 64 64" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><g transform="translate(32 20) scale(0.4)"><path class="s2 k-gruen" fill="none" stroke-width="4" d="M0 0 C 2 30, -2 60, 0 90"/><g transform="translate(-16 54) rotate(-50) scale(0.6)"><path class="s f-gruen" d="M0 30 C -22 10, -20 -20, 0 -34 C 20 -20, 22 10, 0 30 Z"/><path class="s2 k-gruen" fill="none" d="M0 34 V -26 M0 0 L -10 -10 M0 12 L 10 2 M 0 -12 L 8 -20"/></g><g transform="translate(14 70) rotate(50) scale(0.55)"><path class="s f-gruen" d="M0 30 C -22 10, -20 -20, 0 -34 C 20 -20, 22 10, 0 30 Z"/><path class="s2 k-gruen" fill="none" d="M0 34 V -26 M0 0 L -10 -10 M0 12 L 10 2 M 0 -12 L 8 -20"/></g><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(0 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(60 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(120 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(180 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(240 0 0)"/><ellipse class="s f-rosa" cx="0" cy="-16" rx="9" ry="17" transform="rotate(300 0 0)"/><circle class="s f-gelb" cx="0" cy="0" r="10"/></g></svg><h1>Aufgaben: Aufbau einer Blütenpflanze</h1></div>
   <p class="legende">Grundlage ist der Lerntext <a href="../lerntexte/01-pflanze.html">Aufbau einer Blütenpflanze</a>.
   AFB I = wiedergeben, AFB II = anwenden und erklären, AFB III = beurteilen und Stellung nehmen.</p>
   <div class="knopfreihe nicht-drucken">
-    <button class="knopf leise" type="button" onclick="window.print()">Als Arbeitsblatt drucken</button>
+    <button class="knopf leise" type="button" onclick="window.druckblattDrucken ? druckblattDrucken() : window.print()">Als Arbeitsblatt drucken</button>
   </div>
   <p class="nicht-drucken legende">Beim Drucken werden automatisch Schreiblinien eingefügt.</p>
   <p class="nur-druck">Name: ______________________________ &nbsp; Datum: ______________</p>
@@ -39,5 +47,6 @@
       <p>Biologie, Klasse 5. Die Übungen speichern keine Daten und funktionieren ohne Anmeldung.</p>
     </div>
   </footer>
+<script src="../../assets/druckblatt.js" defer></script>
 </body>
 </html>
